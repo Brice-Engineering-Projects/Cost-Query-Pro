@@ -50,36 +50,72 @@ No formal project-specific ownership transfer agreement has been identified by t
 
 MC subsequently continued development in a separate implementation, known internally as Cost Monkey, and incorporated corporate data. As of November 26, 2026, the developer understands that implementation to be in beta. The developer has not reviewed or had access to its subsequent source code and makes no claims regarding its architecture, implementation details, or exact relationship to the original code.
 
-## 6. Pre-adoption baseline
+## 6. Historical Development Baseline
 
-The baseline represents the last verified independently developed repository revision preceding the provision of the repository to MC. It does not establish the exact revision copied by MC unless separately confirmed.
+The `independent-dev` branch was established to preserve
+the independently developed state of CostQueryPro prior
+to corporate handoff in 2026.
 
-| Baseline attribute | Value |
-|---|---|
-| Repository URL | TBD — verify |
-| Branch | TBD — verify |
-| Full commit SHA | TBD — verify |
-| Commit date | TBD — verify |
-| Repository handoff date | TBD — verify |
-| Proposed annotated tag | `pre-adoption-2026` |
-| Estimated scope completion | 70–75% (assessment attributed to MC’s AI development lead) |
-| Corporate data incorporated | None, according to developer recollection |
-| Production readiness | Not established |
+No subsequent development has occurred on this branch.
 
-### 6.1 Baseline technical inventory
+### 6.1 Git References
 
-Populate this section from the verified historical revision, not from the current corporate implementation.
+| Attribute | Value |
+| --- | --- |
+| Historical branch | `independent-dev` |
+| Development commit | `7004de7f3902acac27a7013b66fbb542a6bb4d52` |
+| Development commit date | August 10, 2026, 19:08:24 EDT |
+| Historical tag | `pre-adoption-2026` |
+| Tagged merge commit | `2bace1796dc7a597eb8c917e35514c0b5ddea6f0` |
+| Merge commit date | August 10, 2026, 19:18:28 EDT |
+| Pull request | PR #12 |
+| Development milestone | Phase 2 |
+| Tag creation date | November 26, 2026 |
+| File content comparison | Identical |
 
-| Area | Historical implementation status | Supporting file or commit |
-|---|---|---|
-| Backend | TBD | TBD |
-| Frontend | TBD | TBD |
-| Database and schema | TBD | TBD |
-| Cost query functionality | TBD | TBD |
-| Analytics | TBD | TBD |
-| Tests and verification | TBD | TBD |
-| Documentation | TBD | TBD |
-| Deployment readiness | TBD | TBD |
+### 6.2 Development Milestone
+
+Phase 2 included:
+
+- Natural-language cost analytics.
+- Architecture hardening.
+- Audit remediation.
+- Dependency upgrades.
+
+The final independent development commit was subsequently
+incorporated into the repository through Pull Request #12.
+
+The annotated tag `pre-adoption-2026` identifies the
+resulting merge commit.
+
+A Git comparison confirmed that the historical branch
+and tagged merge commit contain identical tracked file
+contents.
+
+### 6.3 Development Status at Handoff
+
+At the time of corporate handoff, McKim & Creed's AI
+development lead assessed CostQueryPro as approximately
+70–75% complete.
+
+This assessment was provided by the AI development lead
+and was not a self-assessment by the original developer.
+
+No proprietary corporate datasets were incorporated into
+the original independently developed application.
+
+### 6.4 Preservation of Historical Baseline
+
+The `independent-dev` branch and `pre-adoption-2026` tag
+shall remain unchanged to preserve the historical
+independent development baseline.
+
+The exact repository revision obtained by McKim & Creed
+and its subsequent corporate repository history have
+not been independently verified.
+
+All future independent development will occur separately
+from these preserved historical references.
 
 ## 7. Development lineage
 
