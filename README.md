@@ -9,7 +9,7 @@ Built with **FastAPI**, **SQLAlchemy**, and **PostgreSQL**, Cost Query Pro is de
 
 | Branch   | Build Status                                                                                                                                                                                                              | Python                                                                                    | Framework                                                                                   | License                                                            | Project Status                                                         |
 | -------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ------------------------------------------------------------------ | ---------------------------------------------------------------------- |
-| **main** | [![Main Build](https://github.com/Brice-Engineering-Projects/Cost-Query-Pro/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/Brice-Engineering-Projects/Cost-Query-Pro/actions/workflows/ci-cd.yml) | ![Python 3.12](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white) | ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green?logo=fastapi&logoColor=white) | ![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg) | ![Status](https://img.shields.io/badge/Status-In%20Development-orange) |
+| **main** | [![Main Build](https://github.com/Brice-Engineering-Projects/Cost-Query-Pro/actions/workflows/ci-cd.yml/badge.svg?branch=main)](https://github.com/Brice-Engineering-Projects/Cost-Query-Pro/actions/workflows/ci-cd.yml) | ![Python 3.12](https://img.shields.io/badge/Python-3.12-blue?logo=python&logoColor=white) | ![FastAPI](https://img.shields.io/badge/FastAPI-Backend-green?logo=fastapi&logoColor=white) | [![License: Proprietary](https://img.shields.io/badge/License-Proprietary-red.svg)](LICENSE.md) | ![Status](https://img.shields.io/badge/Status-In%20Development-orange) |
 
 **Version:** v0.1.0
 **Status:** Early Release (MVP)
@@ -194,7 +194,7 @@ The full annotated directory tree lives in
 
 ## 🪪 License & Author
 
-This project is open source under the **MIT License** — free to use, modify, and distribute.
+Cost Query Pro is a private, proprietary project. New development is not licensed for use, modification, or distribution unless expressly authorized in writing by the applicable copyright holder. Previously released versions distributed under the MIT License remain subject to their original terms. See [`LICENSE.md`](LICENSE.md).
 
 **Author:** Brice A. Nelson<br>
 🌐 [devbybrice.com](https://www.devbybrice.com)<br>
